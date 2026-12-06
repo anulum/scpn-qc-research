@@ -5,14 +5,40 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-RESEARCH — repository construction preview
+SCPN-QC-RESEARCH — repository foundation
 -->
-# Repository boundary
 
-Status: proposed construction profile.
+# Decision: keep paper-specific models and research adapters in SCPN QC Research
 
-Paper-specific model parameters and adapters, hypotheses and scientific experiments kept distinct from generic numerical primitives.
+## Context
 
-Keep Paper-27 values, factories and paper-specific assumptions with their original owner; compose the generic leaf through the stable interface.
+Paper-specific constants and adapters inside generic modules make every user depend on research choices they did not make. Keeping them in one explicitly non-stable repository, reached only through entry points, keeps the generic members clean and the research honest about its status.
 
-Acceptance requires this independent check: Check the immutable reference values and one shared legacy object, seeded defaults and old pickle path. A paper-specific prior cannot silently enter a generic device.
+## Decision
+
+**What SCPN QC Research owns:**
+- model parameter set;
+- hypothesis;
+- experiment record;
+- adapter registration.
+
+**What it imports:** the public interfaces of any stable member; nothing imports it.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| generic Hamiltonian construction | SCPN QC Core |
+| dynamics and solvers | SCPN QC Sim |
+| benchmarks and reproduction | SCPN QC Bench |
+
+## Consequences
+
+**What can be qualified now:** repository governance and validation tooling, before domain code exists.
+
+**What it cannot qualify:** unimplemented schemas, checks or records.
+
+**Architectural consequences:**
+- Generic members reach research code only through entry points.
+- Hypotheses and refutations are recorded together.
+- A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

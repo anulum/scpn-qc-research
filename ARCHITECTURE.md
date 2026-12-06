@@ -5,14 +5,43 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-RESEARCH — repository construction preview
+SCPN-QC-RESEARCH — repository foundation
 -->
+
 # Architecture
 
-Paper-specific model parameters and adapters, hypotheses and scientific experiments kept distinct from generic numerical primitives.
+## Current executable surface
 
-Source layout: `src/scpn_qc_research`. Planned direct package dependencies: SCPN-QC-CONTRACTS, SCPN-QC-CORE, SCPN-QC-AD, SCPN-QC-SIM, SCPN-QC-COMPILER, SCPN-QC-QNODE, SCPN-QC-HAL, SCPN-QC-MITIGATION, SCPN-QC-QEC, SCPN-QC-CONTROL, SCPN-QC-ANALYSIS, SCPN-QC-LEARN, SCPN-QC-APPS, SCPN-QC-STUDIO.
+The checkout contains:
+- repository validation tooling;
+- dedicated tests;
+- workflow definitions;
+- native documentation.
 
-Keep Paper-27 values, factories and paper-specific assumptions with their original owner; compose the generic leaf through the stable interface.
+No domain component of SCPN QC Research is implemented yet. The metadata keeps domain capabilities, claims and qualified record formats empty.
 
-See [boundary decision](docs/adr/0001-repository-boundary.md).
+## Intended data flow
+
+1. **State.** A hypothesis is stated with its refutation condition.
+2. **Parameterise.** A paper-specific parameter set is recorded with its source and reference values.
+3. **Register.** Adapters register through entry points owned here.
+4. **Experiment.** An experiment runs under a fixed protocol and its outcome, including a refutation, is recorded.
+
+## Ownership
+
+**This project owns** the planned SCPN QC Research records and their boundary rules.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| generic Hamiltonian construction | SCPN QC Core |
+| dynamics and solvers | SCPN QC Sim |
+| benchmarks and reproduction | SCPN QC Bench |
+
+## Interpretation
+
+- **Research, not product.** Nothing here is a stable interface.
+- **Refutations count.** A refuted hypothesis is a result.
+
+Read [the documentation architecture](docs/ARCHITECTURE.md) for the planned records, domain rules and schema identifiers.

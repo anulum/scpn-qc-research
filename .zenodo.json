@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-RESEARCH",
-  "description": "Paper-specific model parameters and adapters, hypotheses and scientific experiments kept distinct from generic numerical primitives.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for the research side of the SCPN quantum computing repositories: paper-specific parameter sets, entry-point adapters, hypotheses and experiment records, kept apart from generic primitives. No record schema is released.",
+  "keywords": [
+    "quantum computing research",
+    "hypothesis testing",
+    "reproducibility",
+    "research software"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC Research",
   "upload_type": "software"
 }
