@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for the research side of the SCPN quantum computing repositories: paper-specific parameter sets, entry-point adapters, hypotheses and experiment records, kept apart from generic primitives. No record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981639",
   "issueTracker": "https://github.com/anulum/scpn-qc-research/issues",
   "keywords": [
     "quantum computing research",
