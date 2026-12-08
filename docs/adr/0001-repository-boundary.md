@@ -17,6 +17,7 @@ Paper-specific constants and adapters inside generic modules make every user dep
 ## Decision
 
 **What SCPN QC Research owns:**
+
 - model parameter set;
 - hypothesis;
 - experiment record;
@@ -39,6 +40,7 @@ Paper-specific constants and adapters inside generic modules make every user dep
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Generic members reach research code only through entry points.
 - Hypotheses and refutations are recorded together.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

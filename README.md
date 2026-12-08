@@ -33,6 +33,7 @@ SCPN QC Research is part of the **SCPN Quantum Computing Systems** group (SCPN-Q
 There is no register or experiment command, no registered record format, and no stored hypothesis, parameter set or experiment.
 
 **What does not exist yet:**
+
 - a parameter set or adapter or its CI;
 - a hypothesis or experiment record;
 - a registered record schema;
@@ -60,6 +61,7 @@ There is no register or experiment command, no registered record format, and no 
 **Downstream:** research users only; generic members reach its adapters through entry points, never by import.
 
 **Explicit non-claims and operating boundaries:**
+
 - This repository is not a stable interface; its contents may change between releases.
 - A paper-specific prior never enters a generic member silently: it is registered through an entry point.
 - A refuted hypothesis stays on record.
@@ -68,6 +70,7 @@ There is no register or experiment command, no registered record format, and no 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -90,6 +93,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a stored hypothesis, a parameter set or an experiment outcome.
@@ -115,6 +119,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

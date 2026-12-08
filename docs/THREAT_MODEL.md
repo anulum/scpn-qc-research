@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - parameter sets and their sources;
 - hypotheses;
 - experiment outcomes.
 
 They grant no authority to:
+
 - change a reference value silently;
 - inject a prior into a generic member;
 - drop a refuted hypothesis.
