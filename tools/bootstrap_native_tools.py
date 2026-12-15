@@ -20,7 +20,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import BinaryIO, TextIO, cast
 
-PROVENANCE_SHA256 = "802cf1196064f8c838f2096662ff973416ac41bdf1d7c89939cf10130ef71339"
+from foundation_facts import FACTS
+
+PROVENANCE_SHA256 = FACTS.pin("native-tool-provenance.json")
 
 
 @dataclass(frozen=True)
@@ -243,7 +245,7 @@ def bootstrap_native_tools(root: Path, *, install: bool = False) -> NativeToolRe
     except ValueError:
         return NativeToolReport((NativeToolIssue("invocation", "invalid_root", 4),), install)
     reasons: list[NativeToolIssue] = []
-    receipt = _read(root, "native-tool-provenance.json", 8251)
+    receipt = _read(root, "native-tool-provenance.json", FACTS.size("native-tool-provenance.json"))
     if isinstance(receipt, NativeToolIssue):
         return NativeToolReport((receipt,), install)
     if hashlib.sha256(receipt).hexdigest() != PROVENANCE_SHA256:
