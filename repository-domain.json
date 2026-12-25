@@ -15,9 +15,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SCPN-QC-RESEARCH",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "7e302d2b0b1008c464072f12de74f75c5ed4f056a1852f8ebf3c0d1e6b5eb170",
+    "development_lock_sha256": "3455506d11040c63ad21607cf9e52af4ab7695aef5f11609bb53f129d33f5df3",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
