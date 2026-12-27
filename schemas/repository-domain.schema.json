@@ -51,7 +51,7 @@
           "const": "3.13"
         },
         "development_lock_sha256": {
-          "const": "3455506d11040c63ad21607cf9e52af4ab7695aef5f11609bb53f129d33f5df3"
+          "const": "e37476e1c148dd33a884319016dfd6f132f707aa5d7d4d89472e0a5fe2793b78"
         },
         "supported_range": {
           "const": ">=3.13.16,<3.14"
@@ -62,30 +62,6 @@
         "design_baseline",
         "development_lock_sha256",
         "supported_range"
-      ],
-      "type": "object"
-    },
-    "validation_profile": {
-      "additionalProperties": false,
-      "properties": {
-        "id": {
-          "const": "gotm.enterprise-repository-tier0.local-scaffold"
-        },
-        "profile_sha256": {
-          "const": "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
-        },
-        "revision": {
-          "const": "2026-10-04"
-        },
-        "standard_sha256": {
-          "const": "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-        }
-      },
-      "required": [
-        "id",
-        "profile_sha256",
-        "revision",
-        "standard_sha256"
       ],
       "type": "object"
     }
@@ -101,8 +77,7 @@
     "public_remote",
     "qualified_owned_schema_ids",
     "repository_name",
-    "tooling_python",
-    "validation_profile"
+    "tooling_python"
   ],
   "title": "SCPN QC Research local repository metadata",
   "type": "object"
